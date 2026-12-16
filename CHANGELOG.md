@@ -11,6 +11,90 @@ under `## [Unreleased]`: it stays empty.
 
 ## [Unreleased]
 
+## [2026.12.2] - 2026-12-16
+
+### fasthep-toolbench
+
+Unchanged: stays at 2026.12.1.
+
+### fasthep-flow
+
+#### Added
+
+- **Breaking**: **compiler**: Bind hooks under hooks: with validated params and namespaced events (2026-12-14)
+- **Breaking**: **compiler**: Run compile hooks as hooks bound under hooks: (2026-12-15)
+- **hooks**: Add HookParams as the base of a hook's Params (2026-12-14)
+- **hooks**: Add default_node_output for hooks bound to a node (2026-12-15)
+- **model**: Add the Hook base class and the on decorator (2026-12-14)
+- **model**: A Hook builds its default Params when none are given (2026-12-14)
+- **model**: Add the compile.* hook events (2026-12-15)
+- **Breaking**: **persistence**: Store hook results with the partition evidence and let observe hooks reuse (2026-12-15)
+- **runtime**: Describe a hook from its class, with Params validation (2026-12-14)
+- **Breaking**: **runtime**: Run hooks from the plan with modes, ordering and an error policy (2026-12-14)
+
+#### Changed
+
+- **Breaking**: **compiler**: Run compile.node hooks at lowering and drop the hep.hist special cases (2026-12-15)
+- **Breaking**: **hooks**: Replace observers and execution modifiers with hooks bound by at (2026-12-15)
+- **runtime**: Remove the ProvenanceRecorder serialise and validate forwarders (2026-12-14)
+
+#### Fixed
+
+- **api**: Reject a plan with non-empty execution_hooks, test the message (2026-12-14)
+- **hooks**: Resolve hook params to plain data so a plan with them can be written (2026-12-15)
+
+### fasthep-distributed
+
+#### Added
+
+- **persistence**: Keep observe hook results across workers and reused partitions (2026-12-15)
+
+### fasthep-carpenter
+
+#### Added
+
+- **Breaking**: **hist**: Complete hep.hist params in a compile.node hook (2026-12-15)
+- **Breaking**: **hooks**: Move the GPU execution modifiers to modify hooks (2026-12-15)
+
+#### Fixed
+
+- **hooks**: Pass tuples to the GPU hook params in the manual tests (2026-12-15)
+
+### fasthep-curator
+
+#### Added
+
+- **Breaking**: **compile**: Bind dataset_metadata.root_tree as a flow Hook (2026-12-15)
+- **hooks**: Expose the dataset k-factor in the dataset context (2026-12-11)
+- **Breaking**: **hooks**: Move the branches and schema snapshot observers to observe hooks (2026-12-15)
+- **hooks**: Record every node in the resource usage hook (2026-12-15)
+
+#### Changed
+
+- **Breaking**: **hooks**: Build the execution hooks on the Flow Hook class (2026-12-14)
+- **hooks**: Derive the hook parameters from HookParams (2026-12-14)
+
+### fasthep-render
+
+#### Added
+
+- **Breaking**: **graph**: Bind fasthep.render.graph_d2 as a flow Hook (2026-12-15)
+- **Breaking**: **hist**: Infer histogram render axes in a compile.node hook (2026-12-15)
+
+#### Fixed
+
+- **hist**: Always render with the non-interactive Agg backend (2026-12-16)
+
+### fasthep-cli
+
+Unchanged: stays at 2026.12.1.
+
+### fasthep-workshop
+
+#### Added
+
+- **Breaking**: **workflows**: Bind schema snapshots as hooks instead of observers (2026-12-15)
+
 ## [2026.12.1] - 2026-12-14
 
 ### fasthep-toolbench
