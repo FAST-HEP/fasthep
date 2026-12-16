@@ -11,6 +11,52 @@ under `## [Unreleased]`: it stays empty.
 
 ## [Unreleased]
 
+## [2026.12.3] - 2026-12-16
+
+### fasthep-toolbench
+
+#### Added
+
+- **tools**: Register and install pixi (2026-12-16)
+
+### fasthep-flow
+
+#### Changed
+
+- **Breaking**: **compiler**: Rename the packed-pixi environment type to packed-env (2026-12-16)
+
+### fasthep-distributed
+
+#### Added
+
+- **dask**: Check for the packed archive before preparing a run (2026-12-16)
+
+#### Changed
+
+- **Breaking**: **dask**: Rename the packed-pixi environment type to packed-env (2026-12-16)
+
+### fasthep-carpenter
+
+Unchanged: stays at 2026.12.2.
+
+### fasthep-curator
+
+Unchanged: stays at 2026.12.2.
+
+### fasthep-render
+
+Unchanged: stays at 2026.12.2.
+
+### fasthep-cli
+
+Unchanged: stays at 2026.12.1.
+
+### fasthep-workshop
+
+#### Fixed
+
+- **deps**: Require the 2026.12.3 packages for the packed-env tutorial (2026-12-16)
+
 ## [2026.12.2] - 2026-12-16
 
 ### fasthep-toolbench
