@@ -31,12 +31,12 @@ dependencies = []
 
 [project.optional-dependencies]
 basic = [
-  "fasthep-flow == 2026.12.2",
+  "fasthep-flow == 2026.12.3",
   "fasthep-cli == 2026.12.1",
 ]
 
 hep = [
-  "fasthep-flow == 2026.12.2",
+  "fasthep-flow == 2026.12.3",
   "fasthep-cli == 2026.12.1",
   "fasthep-curator == 2026.12.2",
   "fasthep-carpenter == 2026.12.2",
@@ -44,16 +44,16 @@ hep = [
 ]
 
 full = [
-  "fasthep-flow == 2026.12.2",
+  "fasthep-flow == 2026.12.3",
   "fasthep-cli == 2026.12.1",
   "fasthep-curator == 2026.12.2",
   "fasthep-carpenter == 2026.12.2",
   "fasthep-render == 2026.12.2",
-  "fasthep-toolbench == 2026.12.1",
+  "fasthep-toolbench == 2026.12.3",
 ]
 
 workshop = [
-  "fasthep-workshop == 2026.12.2",
+  "fasthep-workshop == 2026.12.3",
 ]
 
 test = [
